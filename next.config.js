@@ -54,12 +54,12 @@ module.exports = {
         return [
             {
                 source: '/download/windows',
-                destination: 'https://github.com/mikekode/church-projector/releases/download/v2.1.31/Creenly.Setup.exe',
+                destination: 'https://github.com/MikeKodeRepo/Automations/releases/download/v2.1.31/Creenly.Setup.exe',
                 permanent: false,
             },
             {
                 source: '/download/mac',
-                destination: 'https://github.com/mikekode/church-projector/releases/download/v2.1.31/Creenly-Setup-arm64.dmg',
+                destination: 'https://github.com/MikeKodeRepo/Automations/releases/download/v2.1.31/Creenly-2.1.31-arm64.dmg',
                 permanent: false,
             },
         ]
