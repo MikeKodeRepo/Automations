@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# Electron build output
+dist-build
+resources/app
+
+# Environment files (SENSITIVE - never commit!)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+
+# Vercel
+.vercel
+
+# Temporary/debug files
+*.log
+*.txt
+!LICENSE.txt
+!public/robots.txt
+
+# Credentials (SENSITIVE)
+credentials.json
+token.json
+*.pem
+*.key
+secrets.json

@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 10, 10, 10;
+  --font-inter: 'Inter', sans-serif;
+  --font-libre: 'Libre Baskerville', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+
+  /* Default to dark to prevent flash of light mode */
+  html {
+    background-color: black;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-inter);
+    /* Default dark, override for light mode */
+    @apply bg-black text-white selection:bg-indigo-500/30;
+  }
+
+  /* Light mode overrides when dark class is NOT present */
+  html:not(.dark) body {
+    @apply bg-zinc-50 text-zinc-900;
+  }
+}
+
+/* Custom Scrollbar for "Enterprise" feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-200 dark:bg-zinc-900/50 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-400 dark:bg-zinc-600 rounded hover:bg-zinc-500 transition-colors;
+  min-height: 40px;
+}
+
+/* Ensure transcript area scrollbar is always visible */
+.transcript-scroll::-webkit-scrollbar-thumb {
+  @apply bg-zinc-500;
+}
